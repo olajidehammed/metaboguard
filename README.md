@@ -33,3 +33,7 @@ Copy `reproducibility/` to a separate working directory. Install dependencies fr
 Run `python verify_release.py` at the repository root to check the 36 immutable research-file checksums, model/protocol links and 440 comparison ledger entries. The manifest intentionally excludes mutable repository metadata, the license and the manifest itself. `browser_test.py` is the offline browser test harness; see `browser_verification.txt` for the historical recorded checks. Automated direct local-file navigation was blocked, so automated tests used injected HTML. The owner reported the application works on their device; offline conditions were not separately documented.
 
 See LICENSE for software licensing. Underlying data terms remain separate.
+
+###Cite this software
+
+Olajide, H. A. (2026). MetaboGuard: Measurement Robustness and Screening Research (Version 0.1.0-rc1) [Computer software]. Zenodo. [https://doi.org/10.5281/zenodo.25228440](https://doi.org/10.5281/zenodo.25228440).
