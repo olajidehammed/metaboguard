@@ -1,0 +1,93 @@
+{
+  "version": "0.1.0-rc1",
+  "reference": {
+    "age": 50.0,
+    "sex": 1.0,
+    "bmi": 25.0,
+    "waist": 90.0
+  },
+  "steps": {
+    "age": 10.0,
+    "sex": 1.0,
+    "bmi": 5.0,
+    "waist": 10.0
+  },
+  "models": {
+    "M0": {
+      "intercept": -3.1280698913240763,
+      "coefficients": {
+        "age": 0.3895973052531896,
+        "sex": -0.2061851393112133
+      },
+      "features": [
+        "age",
+        "sex"
+      ]
+    },
+    "M1": {
+      "intercept": -3.7229624460856208,
+      "coefficients": {
+        "age": 0.4713372039335315,
+        "sex": -0.47777871044710185,
+        "bmi": 0.5304116329928603
+      },
+      "features": [
+        "age",
+        "sex",
+        "bmi"
+      ]
+    },
+    "M2": {
+      "intercept": -3.9728233564627575,
+      "coefficients": {
+        "age": 0.4042334715933049,
+        "sex": -0.11919675640578875,
+        "waist": 0.4973364784941201
+      },
+      "features": [
+        "age",
+        "sex",
+        "waist"
+      ]
+    },
+    "M3": {
+      "intercept": -3.904837040968748,
+      "coefficients": {
+        "age": 0.4329823282064247,
+        "sex": -0.2578714260534163,
+        "bmi": 0.20818339412919595,
+        "waist": 0.3192013577121475
+      },
+      "features": [
+        "age",
+        "sex",
+        "bmi",
+        "waist"
+      ]
+    }
+  },
+  "means": {
+    "bmi": 29.147401745522284,
+    "waist": 98.86565381702471
+  },
+  "development_ranges": {
+    "age": [
+      20.0,
+      80.0
+    ],
+    "bmi": [
+      15.0,
+      82.0
+    ],
+    "waist": [
+      63.2,
+      178.0
+    ]
+  },
+  "source_model_sha256": "253fd561c8a46de3c4424e98688b02863a9f1512ff6ec3e59e49902283fbb19b",
+  "protocol_sha256": "be77afb8431448c8b49df827812278d19212801aed3d592d3c2d996482fea02f",
+  "development_sha256": "25260f18d2acb117f28eee7a3c9744d6a9afd0dd274497f252a22f2cb10a801e",
+  "validation_sha256": "e320b8fd0803602b8fc47dfb3c534aa757e5a42c8dae7fab80e9eae2aa29d37b",
+  "clinical_use": false,
+  "geographic_validation": "Not performed; Uganda access pending"
+}

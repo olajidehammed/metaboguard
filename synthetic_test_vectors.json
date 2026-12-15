@@ -1,0 +1,452 @@
+[
+  {
+    "input": {
+      "age": 20,
+      "sex": 1,
+      "bmi": 25.0,
+      "waist": 90.0
+    },
+    "route": "M3",
+    "expected": {
+      "Complete_input_only": 0.005465691088225504,
+      "Mean_imputation": 0.005465691088225504,
+      "Shared_fallback": 0.005465691088225504,
+      "Guarded_fallback": 0.005465691088225504
+    }
+  },
+  {
+    "input": {
+      "age": 20,
+      "sex": 1,
+      "bmi": 32.0,
+      "waist": null
+    },
+    "route": "M1",
+    "expected": {
+      "Complete_input_only": null,
+      "Mean_imputation": 0.00966689303013139,
+      "Shared_fallback": 0.012195740946668136,
+      "Guarded_fallback": 0.012195740946668136
+    }
+  },
+  {
+    "input": {
+      "age": 20,
+      "sex": 1,
+      "bmi": null,
+      "waist": 105.0
+    },
+    "route": "M2",
+    "expected": {
+      "Complete_input_only": null,
+      "Mean_imputation": 0.010432955189658559,
+      "Shared_fallback": 0.011663959561599671,
+      "Guarded_fallback": 0.011663959561599671
+    }
+  },
+  {
+    "input": {
+      "age": 20,
+      "sex": 1,
+      "bmi": null,
+      "waist": null
+    },
+    "route": "M0",
+    "expected": {
+      "Complete_input_only": null,
+      "Mean_imputation": 0.008593597301847207,
+      "Shared_fallback": 0.013428429522011483,
+      "Guarded_fallback": null
+    }
+  },
+  {
+    "input": {
+      "age": 20,
+      "sex": 1,
+      "bmi": 19.0,
+      "waist": 70.0
+    },
+    "route": "M3",
+    "expected": {
+      "Complete_input_only": 0.0022557672290730957,
+      "Mean_imputation": 0.0022557672290730957,
+      "Shared_fallback": 0.0022557672290730957,
+      "Guarded_fallback": 0.0022557672290730957
+    }
+  },
+  {
+    "input": {
+      "age": 20,
+      "sex": 2,
+      "bmi": 25.0,
+      "waist": 90.0
+    },
+    "route": "M3",
+    "expected": {
+      "Complete_input_only": 0.0042285633354028195,
+      "Mean_imputation": 0.0042285633354028195,
+      "Shared_fallback": 0.0042285633354028195,
+      "Guarded_fallback": 0.0042285633354028195
+    }
+  },
+  {
+    "input": {
+      "age": 20,
+      "sex": 2,
+      "bmi": 32.0,
+      "waist": null
+    },
+    "route": "M1",
+    "expected": {
+      "Complete_input_only": null,
+      "Mean_imputation": 0.007486005070596538,
+      "Shared_fallback": 0.00759850318046042,
+      "Guarded_fallback": 0.00759850318046042
+    }
+  },
+  {
+    "input": {
+      "age": 20,
+      "sex": 2,
+      "bmi": null,
+      "waist": 105.0
+    },
+    "route": "M2",
+    "expected": {
+      "Complete_input_only": null,
+      "Mean_imputation": 0.008080650866471096,
+      "Shared_fallback": 0.010366904310673594,
+      "Guarded_fallback": 0.010366904310673594
+    }
+  },
+  {
+    "input": {
+      "age": 20,
+      "sex": 2,
+      "bmi": null,
+      "waist": null
+    },
+    "route": "M0",
+    "expected": {
+      "Complete_input_only": null,
+      "Mean_imputation": 0.006653222220537053,
+      "Shared_fallback": 0.010953883095286375,
+      "Guarded_fallback": null
+    }
+  },
+  {
+    "input": {
+      "age": 20,
+      "sex": 2,
+      "bmi": 19.0,
+      "waist": 70.0
+    },
+    "route": "M3",
+    "expected": {
+      "Complete_input_only": 0.0017439132866406903,
+      "Mean_imputation": 0.0017439132866406903,
+      "Shared_fallback": 0.0017439132866406903,
+      "Guarded_fallback": 0.0017439132866406903
+    }
+  },
+  {
+    "input": {
+      "age": 50,
+      "sex": 1,
+      "bmi": 25.0,
+      "waist": 90.0
+    },
+    "route": "M3",
+    "expected": {
+      "Complete_input_only": 0.019746459549873634,
+      "Mean_imputation": 0.019746459549873634,
+      "Shared_fallback": 0.019746459549873634,
+      "Guarded_fallback": 0.019746459549873634
+    }
+  },
+  {
+    "input": {
+      "age": 50,
+      "sex": 1,
+      "bmi": 32.0,
+      "waist": null
+    },
+    "route": "M1",
+    "expected": {
+      "Complete_input_only": null,
+      "Mean_imputation": 0.03454330761814221,
+      "Shared_fallback": 0.04831986803694646,
+      "Guarded_fallback": 0.04831986803694646
+    }
+  },
+  {
+    "input": {
+      "age": 50,
+      "sex": 1,
+      "bmi": null,
+      "waist": 105.0
+    },
+    "route": "M2",
+    "expected": {
+      "Complete_input_only": null,
+      "Mean_imputation": 0.03720666147184005,
+      "Shared_fallback": 0.038168869782554314,
+      "Guarded_fallback": 0.038168869782554314
+    }
+  },
+  {
+    "input": {
+      "age": 50,
+      "sex": 1,
+      "bmi": null,
+      "waist": null
+    },
+    "route": "M0",
+    "expected": {
+      "Complete_input_only": null,
+      "Mean_imputation": 0.030793915859015787,
+      "Shared_fallback": 0.041964134936008604,
+      "Guarded_fallback": null
+    }
+  },
+  {
+    "input": {
+      "age": 50,
+      "sex": 1,
+      "bmi": 19.0,
+      "waist": 70.0
+    },
+    "route": "M3",
+    "expected": {
+      "Complete_input_only": 0.00821895060456458,
+      "Mean_imputation": 0.00821895060456458,
+      "Shared_fallback": 0.00821895060456458,
+      "Guarded_fallback": 0.00821895060456458
+    }
+  },
+  {
+    "input": {
+      "age": 50,
+      "sex": 2,
+      "bmi": 25.0,
+      "waist": 90.0
+    },
+    "route": "M3",
+    "expected": {
+      "Complete_input_only": 0.015326776039931496,
+      "Mean_imputation": 0.015326776039931496,
+      "Shared_fallback": 0.015326776039931496,
+      "Guarded_fallback": 0.015326776039931496
+    }
+  },
+  {
+    "input": {
+      "age": 50,
+      "sex": 2,
+      "bmi": 32.0,
+      "waist": null
+    },
+    "route": "M1",
+    "expected": {
+      "Complete_input_only": null,
+      "Mean_imputation": 0.02690266288265229,
+      "Shared_fallback": 0.030526296136571856,
+      "Guarded_fallback": 0.030526296136571856
+    }
+  },
+  {
+    "input": {
+      "age": 50,
+      "sex": 2,
+      "bmi": null,
+      "waist": 105.0
+    },
+    "route": "M2",
+    "expected": {
+      "Complete_input_only": null,
+      "Mean_imputation": 0.028994600782333138,
+      "Shared_fallback": 0.03402588776664343,
+      "Guarded_fallback": 0.03402588776664343
+    }
+  },
+  {
+    "input": {
+      "age": 50,
+      "sex": 2,
+      "bmi": null,
+      "waist": null
+    },
+    "route": "M0",
+    "expected": {
+      "Complete_input_only": null,
+      "Mean_imputation": 0.02396201681167728,
+      "Shared_fallback": 0.03441455434026558,
+      "Guarded_fallback": null
+    }
+  },
+  {
+    "input": {
+      "age": 50,
+      "sex": 2,
+      "bmi": 19.0,
+      "waist": 70.0
+    },
+    "route": "M3",
+    "expected": {
+      "Complete_input_only": 0.006362625270347003,
+      "Mean_imputation": 0.006362625270347003,
+      "Shared_fallback": 0.006362625270347003,
+      "Guarded_fallback": 0.006362625270347003
+    }
+  },
+  {
+    "input": {
+      "age": 80,
+      "sex": 1,
+      "bmi": 25.0,
+      "waist": 90.0
+    },
+    "route": "M3",
+    "expected": {
+      "Complete_input_only": 0.06876030700344382,
+      "Mean_imputation": 0.06876030700344382,
+      "Shared_fallback": 0.06876030700344382,
+      "Guarded_fallback": 0.06876030700344382
+    }
+  },
+  {
+    "input": {
+      "age": 80,
+      "sex": 1,
+      "bmi": 32.0,
+      "waist": null
+    },
+    "route": "M1",
+    "expected": {
+      "Complete_input_only": null,
+      "Mean_imputation": 0.11594119786750487,
+      "Shared_fallback": 0.17273384291973873,
+      "Guarded_fallback": 0.17273384291973873
+    }
+  },
+  {
+    "input": {
+      "age": 80,
+      "sex": 1,
+      "bmi": null,
+      "waist": 105.0
+    },
+    "route": "M2",
+    "expected": {
+      "Complete_input_only": null,
+      "Mean_imputation": 0.1240739418935113,
+      "Shared_fallback": 0.11772855004750939,
+      "Guarded_fallback": 0.11772855004750939
+    }
+  },
+  {
+    "input": {
+      "age": 80,
+      "sex": 1,
+      "bmi": null,
+      "waist": null
+    },
+    "route": "M0",
+    "expected": {
+      "Complete_input_only": null,
+      "Mean_imputation": 0.1043113068895263,
+      "Shared_fallback": 0.1235452084151836,
+      "Guarded_fallback": null
+    }
+  },
+  {
+    "input": {
+      "age": 80,
+      "sex": 1,
+      "bmi": 19.0,
+      "waist": 70.0
+    },
+    "route": "M3",
+    "expected": {
+      "Complete_input_only": 0.029480203089091668,
+      "Mean_imputation": 0.029480203089091668,
+      "Shared_fallback": 0.029480203089091668,
+      "Guarded_fallback": 0.029480203089091668
+    }
+  },
+  {
+    "input": {
+      "age": 80,
+      "sex": 2,
+      "bmi": 25.0,
+      "waist": 90.0
+    },
+    "route": "M3",
+    "expected": {
+      "Complete_input_only": 0.05397431255843909,
+      "Mean_imputation": 0.05397431255843909,
+      "Shared_fallback": 0.05397431255843909,
+      "Guarded_fallback": 0.05397431255843909
+    }
+  },
+  {
+    "input": {
+      "age": 80,
+      "sex": 2,
+      "bmi": 32.0,
+      "waist": null
+    },
+    "route": "M1",
+    "expected": {
+      "Complete_input_only": null,
+      "Mean_imputation": 0.0920120252514816,
+      "Shared_fallback": 0.11464449641284902,
+      "Guarded_fallback": 0.11464449641284902
+    }
+  },
+  {
+    "input": {
+      "age": 80,
+      "sex": 2,
+      "bmi": null,
+      "waist": 105.0
+    },
+    "route": "M2",
+    "expected": {
+      "Complete_input_only": null,
+      "Mean_imputation": 0.09865355639159516,
+      "Shared_fallback": 0.10590069998942991,
+      "Guarded_fallback": 0.10590069998942991
+    }
+  },
+  {
+    "input": {
+      "age": 80,
+      "sex": 2,
+      "bmi": null,
+      "waist": null
+    },
+    "route": "M0",
+    "expected": {
+      "Complete_input_only": null,
+      "Mean_imputation": 0.08255828112625263,
+      "Shared_fallback": 0.10289506889788533,
+      "Guarded_fallback": null
+    }
+  },
+  {
+    "input": {
+      "age": 80,
+      "sex": 2,
+      "bmi": 19.0,
+      "waist": 70.0
+    },
+    "route": "M3",
+    "expected": {
+      "Complete_input_only": 0.022932866340029712,
+      "Mean_imputation": 0.022932866340029712,
+      "Shared_fallback": 0.022932866340029712,
+      "Guarded_fallback": 0.022932866340029712
+    }
+  }
+]

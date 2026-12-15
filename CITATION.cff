@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this research software, please cite it using these metadata."
+title: "MetaboGuard: Measurement Robustness and Screening Research"
+type: software
+authors:
+  - family-names: Olajide
+    given-names: Hammed Abolade
+    orcid: "https://orcid.org/0009-0008-9834-7358"
+version: 0.1.0-rc1
+repository-code: "https://github.com/olajidehammed/metaboguard"
+license: MIT
+abstract: "An offline research workspace evaluating statistical screening strategies under simulated missing and inaccurate anthropometry using development and independent temporal validation in NHANES. Research demonstration only; not clinical software."
+keywords:
+  - health data science
+  - epidemiology
+  - prediction models
+  - measurement error
+  - missing data
+  - reproducible research
