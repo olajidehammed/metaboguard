@@ -24,6 +24,12 @@ Source: CDC/NCHS National Health and Nutrition Examination Survey (NHANES), 2017
 
 No raw participant-level datasets or participant-level predictions are included. Uganda STEPS access and geographic validation remain pending; no Uganda data or results are included. Research and educational demonstration only; not validated for clinical use.
 
-This first repository commit contains the verified application, model/evidence, engine tests, builder and historical aggregate logs. The full recovery script, detailed reproducibility tables, manifests and audit ledger remain to be transferred before a complete archival release. No DOI has been registered for MetaboGuard.
+The public repository includes the verified application, full recovery script, detailed aggregate reproducibility tables, source attribution and audit ledger. No DOI has been registered for MetaboGuard.
+
+## Reproduce the analysis
+
+Copy `reproducibility/` to a separate working directory. Install dependencies from `requirements.txt` and run `python recover.py` in that copy with internet access to public CDC downloads. Do not overwrite the archival copy or bypass failed checks. Dependencies are not fully pinned. Never use restricted Uganda data in this pipeline.
+
+Run `python verify_release.py` at the repository root to check the 36 immutable research-file checksums, model/protocol links and 440 comparison ledger entries. The manifest intentionally excludes mutable repository metadata, the license and the manifest itself. `browser_test.py` is the offline browser test harness; see `browser_verification.txt` for the historical recorded checks. Automated direct local-file navigation was blocked, so automated tests used injected HTML. The owner reported the application works on their device; offline conditions were not separately documented.
 
 See LICENSE for software licensing. Underlying data terms remain separate.

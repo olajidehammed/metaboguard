@@ -1,0 +1,155 @@
+{
+  "model_version": "reconstructed-v0.1.0",
+  "development_fingerprint": "25260f18d2acb117f28eee7a3c9744d6a9afd0dd274497f252a22f2cb10a801e",
+  "transformations": {
+    "RIDAGEYR": [
+      50.0,
+      10.0
+    ],
+    "RIAGENDR": [
+      1.0,
+      1.0
+    ],
+    "BMXBMI": [
+      25.0,
+      5.0
+    ],
+    "BMXWAIST": [
+      90.0,
+      10.0
+    ]
+  },
+  "models": {
+    "M0_age_sex_shared": {
+      "features": [
+        "RIDAGEYR",
+        "RIAGENDR"
+      ],
+      "intercept": -3.1280698913240763,
+      "coefficients": {
+        "RIDAGEYR": 0.38959730525318903,
+        "RIAGENDR": -0.20618513931121332
+      },
+      "method": "weighted_logistic",
+      "training_n": 2962,
+      "training_events": 158
+    },
+    "M0_age_sex_available": {
+      "features": [
+        "RIDAGEYR",
+        "RIAGENDR"
+      ],
+      "intercept": -3.147777864957569,
+      "coefficients": {
+        "RIDAGEYR": 0.3852099693377118,
+        "RIAGENDR": -0.1690450035728558
+      },
+      "method": "weighted_logistic",
+      "training_n": 3080,
+      "training_events": 166
+    },
+    "M1_age_sex_bmi_shared": {
+      "features": [
+        "RIDAGEYR",
+        "RIAGENDR",
+        "BMXBMI"
+      ],
+      "intercept": -3.7229624460856208,
+      "coefficients": {
+        "RIDAGEYR": 0.47133720393353173,
+        "RIAGENDR": -0.47777871044710224,
+        "BMXBMI": 0.53041163299286
+      },
+      "method": "weighted_logistic",
+      "training_n": 2962,
+      "training_events": 158
+    },
+    "M1_age_sex_bmi_available": {
+      "features": [
+        "RIDAGEYR",
+        "RIAGENDR",
+        "BMXBMI"
+      ],
+      "intercept": -3.7034886227797297,
+      "coefficients": {
+        "RIDAGEYR": 0.4668519766460065,
+        "RIAGENDR": -0.4330295092681193,
+        "BMXBMI": 0.49903530783457994
+      },
+      "method": "weighted_logistic",
+      "training_n": 3038,
+      "training_events": 164
+    },
+    "M2_age_sex_waist_shared": {
+      "features": [
+        "RIDAGEYR",
+        "RIAGENDR",
+        "BMXWAIST"
+      ],
+      "intercept": -3.9728233564627575,
+      "coefficients": {
+        "RIDAGEYR": 0.40423347159330475,
+        "RIAGENDR": -0.11919675640578889,
+        "BMXWAIST": 0.49733647849411994
+      },
+      "method": "weighted_logistic",
+      "training_n": 2962,
+      "training_events": 158
+    },
+    "M2_age_sex_waist_available": {
+      "features": [
+        "RIDAGEYR",
+        "RIAGENDR",
+        "BMXWAIST"
+      ],
+      "intercept": -3.974604818766514,
+      "coefficients": {
+        "RIDAGEYR": 0.40317682524064297,
+        "RIAGENDR": -0.11173493265819637,
+        "BMXWAIST": 0.4949827136845528
+      },
+      "method": "weighted_logistic",
+      "training_n": 2971,
+      "training_events": 158
+    },
+    "M3_full_core_shared": {
+      "features": [
+        "RIDAGEYR",
+        "RIAGENDR",
+        "BMXBMI",
+        "BMXWAIST"
+      ],
+      "intercept": -3.904837040968748,
+      "coefficients": {
+        "RIDAGEYR": 0.4329823282064249,
+        "RIAGENDR": -0.25787142605341606,
+        "BMXBMI": 0.20818339412919604,
+        "BMXWAIST": 0.3192013577121476
+      },
+      "method": "weighted_logistic",
+      "training_n": 2962,
+      "training_events": 158
+    },
+    "M3_ridge_shared": {
+      "features": [
+        "RIDAGEYR",
+        "RIAGENDR",
+        "BMXBMI",
+        "BMXWAIST"
+      ],
+      "intercept": -3.906635259422046,
+      "coefficients": {
+        "RIDAGEYR": 0.430409029399535,
+        "RIAGENDR": -0.24557328523779473,
+        "BMXBMI": 0.20404100123812488,
+        "BMXWAIST": 0.32144620988371525
+      },
+      "method": "ridge_logistic",
+      "training_n": 2962,
+      "training_events": 158
+    }
+  },
+  "clinical_use": false,
+  "temporal_validation_completed": false,
+  "provenance": "Reconstructed from recorded methods; original serialized bytes unavailable."
+}

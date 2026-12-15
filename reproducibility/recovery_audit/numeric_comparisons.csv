@@ -1,0 +1,441 @@
+check,actual,recorded,tolerance,passed
+coefficient M0_age_sex_shared Intercept,-3.1280698913240763,-3.12807,5.1e-06,True
+coefficient M0_age_sex_shared RIDAGEYR,0.38959730525318903,0.3896,5.1e-06,True
+coefficient M0_age_sex_shared RIAGENDR,-0.20618513931121332,-0.20619,5.1e-06,True
+coefficient M0_age_sex_available Intercept,-3.147777864957569,-3.14778,5.1e-06,True
+coefficient M0_age_sex_available RIDAGEYR,0.3852099693377118,0.38521,5.1e-06,True
+coefficient M0_age_sex_available RIAGENDR,-0.1690450035728558,-0.16905,5.1e-06,True
+coefficient M1_age_sex_bmi_shared Intercept,-3.7229624460856208,-3.72296,5.1e-06,True
+coefficient M1_age_sex_bmi_shared RIDAGEYR,0.47133720393353173,0.47134,5.1e-06,True
+coefficient M1_age_sex_bmi_shared RIAGENDR,-0.47777871044710224,-0.47778,5.1e-06,True
+coefficient M1_age_sex_bmi_shared BMXBMI,0.53041163299286,0.53041,5.1e-06,True
+coefficient M1_age_sex_bmi_available Intercept,-3.7034886227797297,-3.70349,5.1e-06,True
+coefficient M1_age_sex_bmi_available RIDAGEYR,0.4668519766460065,0.46685,5.1e-06,True
+coefficient M1_age_sex_bmi_available RIAGENDR,-0.4330295092681193,-0.43303,5.1e-06,True
+coefficient M1_age_sex_bmi_available BMXBMI,0.49903530783457994,0.49904,5.1e-06,True
+coefficient M2_age_sex_waist_shared Intercept,-3.9728233564627575,-3.97282,5.1e-06,True
+coefficient M2_age_sex_waist_shared RIDAGEYR,0.40423347159330475,0.40423,5.1e-06,True
+coefficient M2_age_sex_waist_shared RIAGENDR,-0.11919675640578889,-0.1192,5.1e-06,True
+coefficient M2_age_sex_waist_shared BMXWAIST,0.49733647849411994,0.49734,5.1e-06,True
+coefficient M2_age_sex_waist_available Intercept,-3.974604818766514,-3.9746,5.1e-06,True
+coefficient M2_age_sex_waist_available RIDAGEYR,0.40317682524064297,0.40318,5.1e-06,True
+coefficient M2_age_sex_waist_available RIAGENDR,-0.11173493265819637,-0.11173,5.1e-06,True
+coefficient M2_age_sex_waist_available BMXWAIST,0.4949827136845528,0.49498,5.1e-06,True
+coefficient M3_full_core_shared Intercept,-3.904837040968748,-3.90484,5.1e-06,True
+coefficient M3_full_core_shared RIDAGEYR,0.4329823282064249,0.43298,5.1e-06,True
+coefficient M3_full_core_shared RIAGENDR,-0.25787142605341606,-0.25787,5.1e-06,True
+coefficient M3_full_core_shared BMXBMI,0.20818339412919604,0.20818,5.1e-06,True
+coefficient M3_full_core_shared BMXWAIST,0.3192013577121476,0.3192,5.1e-06,True
+coefficient M3_ridge_shared Intercept,-3.906635259422046,-3.90664,5.1e-06,True
+coefficient M3_ridge_shared RIDAGEYR,0.430409029399535,0.43041,5.1e-06,True
+coefficient M3_ridge_shared RIAGENDR,-0.24557328523779473,-0.24557,5.1e-06,True
+coefficient M3_ridge_shared BMXBMI,0.20404100123812488,0.20404,5.1e-06,True
+coefficient M3_ridge_shared BMXWAIST,0.32144620988371525,0.32145,5.1e-06,True
+OOF M0_age_sex_shared weighted_AUROC,0.6717921266512072,0.67179,5.1e-06,True
+OOF M0_age_sex_shared weighted_average_precision,0.06796139887175807,0.06796,5.1e-06,True
+OOF M0_age_sex_shared weighted_Brier,0.03836172043022974,0.03836,5.1e-06,True
+OOF M0_age_sex_shared calibration_intercept,-0.0020072502457901603,-0.00201,5.1e-06,True
+OOF M0_age_sex_shared calibration_slope,0.9057284442483968,0.90573,5.1e-06,True
+OOF M0_age_sex_available weighted_AUROC,0.6713875720173529,0.67139,5.1e-06,True
+OOF M0_age_sex_available weighted_average_precision,0.0678218626272537,0.06782,5.1e-06,True
+OOF M0_age_sex_available weighted_Brier,0.03835629169062554,0.03836,5.1e-06,True
+OOF M0_age_sex_available calibration_intercept,0.002234457779165448,0.00223,5.1e-06,True
+OOF M0_age_sex_available calibration_slope,0.9190208913956671,0.91902,5.1e-06,True
+OOF M1_age_sex_bmi_shared weighted_AUROC,0.7722724295347944,0.77227,5.1e-06,True
+OOF M1_age_sex_bmi_shared weighted_average_precision,0.12902865825120816,0.12903,5.1e-06,True
+OOF M1_age_sex_bmi_shared weighted_Brier,0.03728680591913075,0.03729,5.1e-06,True
+OOF M1_age_sex_bmi_shared calibration_intercept,-0.004506534663028447,-0.00451,5.1e-06,True
+OOF M1_age_sex_bmi_shared calibration_slope,0.9488981580086078,0.9489,5.1e-06,True
+OOF M1_age_sex_bmi_available weighted_AUROC,0.7708870399923162,0.77089,5.1e-06,True
+OOF M1_age_sex_bmi_available weighted_average_precision,0.12938095561367358,0.12938,5.1e-06,True
+OOF M1_age_sex_bmi_available weighted_Brier,0.037216144643626756,0.03722,5.1e-06,True
+OOF M1_age_sex_bmi_available calibration_intercept,0.013030074081120255,0.01303,5.1e-06,True
+OOF M1_age_sex_bmi_available calibration_slope,0.9900684344376404,0.99007,5.1e-06,True
+OOF M2_age_sex_waist_shared weighted_AUROC,0.773881399248036,0.77388,5.1e-06,True
+OOF M2_age_sex_waist_shared weighted_average_precision,0.12644339125063414,0.12644,5.1e-06,True
+OOF M2_age_sex_waist_shared weighted_Brier,0.037253262461614096,0.03725,5.1e-06,True
+OOF M2_age_sex_waist_shared calibration_intercept,-0.006050701538391883,-0.00605,5.1e-06,True
+OOF M2_age_sex_waist_shared calibration_slope,0.9416618361135525,0.94166,5.1e-06,True
+OOF M2_age_sex_waist_available weighted_AUROC,0.7737001168717844,0.7737,5.1e-06,True
+OOF M2_age_sex_waist_available weighted_average_precision,0.12864274855538607,0.12864,5.1e-06,True
+OOF M2_age_sex_waist_available weighted_Brier,0.037244221713946736,0.03724,5.1e-06,True
+OOF M2_age_sex_waist_available calibration_intercept,-0.0019146823420781963,-0.00191,5.1e-06,True
+OOF M2_age_sex_waist_available calibration_slope,0.9456957896202689,0.9457,5.1e-06,True
+OOF M3_full_core_shared weighted_AUROC,0.7742768104221197,0.77428,5.1e-06,True
+OOF M3_full_core_shared weighted_average_precision,0.12935292996476666,0.12935,5.1e-06,True
+OOF M3_full_core_shared weighted_Brier,0.03728259943211304,0.03728,5.1e-06,True
+OOF M3_full_core_shared calibration_intercept,-0.0059224800301985805,-0.00592,5.1e-06,True
+OOF M3_full_core_shared calibration_slope,0.9357031679134007,0.9357,5.1e-06,True
+OOF M3_ridge_shared weighted_AUROC,0.7744255466301304,0.77443,5.1e-06,True
+OOF M3_ridge_shared weighted_average_precision,0.1298674994950872,0.12987,5.1e-06,True
+OOF M3_ridge_shared weighted_Brier,0.037268643407068744,0.03727,5.1e-06,True
+OOF M3_ridge_shared calibration_intercept,-0.005841357482572864,-0.00584,5.1e-06,True
+OOF M3_ridge_shared calibration_slope,0.9401802243687865,0.94018,5.1e-06,True
+temporal M0_age_sex_shared weighted_observed_pct,3.6833829537878837,3.68338,5.1e-06,True
+temporal M0_age_sex_shared weighted_predicted_pct,4.191888522843777,4.19189,5.1e-06,True
+temporal M0_age_sex_shared weighted_AUROC,0.6856085420654625,0.68561,5.1e-06,True
+temporal M0_age_sex_shared weighted_average_precision,0.06619167885528503,0.06619,5.1e-06,True
+temporal M0_age_sex_shared weighted_Brier,0.03505076496926405,0.03505,5.1e-06,True
+temporal M0_age_sex_shared calibration_intercept,-0.13709033048177138,-0.13709,5.1e-06,True
+temporal M0_age_sex_shared calibration_slope,0.9726083106972943,0.97261,5.1e-06,True
+temporal M0_age_sex_shared observed_expected_ratio,0.8786929646900719,0.87869,5.1e-06,True
+temporal M0_age_sex_available weighted_observed_pct,3.6833829537878837,3.68338,5.1e-06,True
+temporal M0_age_sex_available weighted_predicted_pct,4.172046127338178,4.17205,5.1e-06,True
+temporal M0_age_sex_available weighted_AUROC,0.6848471619797988,0.68485,5.1e-06,True
+temporal M0_age_sex_available weighted_average_precision,0.0661422662095232,0.06614,5.1e-06,True
+temporal M0_age_sex_available weighted_Brier,0.03505020793082286,0.03505,5.1e-06,True
+temporal M0_age_sex_available calibration_intercept,-0.13197435733753923,-0.13197,5.1e-06,True
+temporal M0_age_sex_available calibration_slope,0.9809597065271595,0.98096,5.1e-06,True
+temporal M0_age_sex_available observed_expected_ratio,0.882872058784722,0.88287,5.1e-06,True
+temporal M1_age_sex_bmi_shared weighted_observed_pct,3.6833829537878837,3.68338,5.1e-06,True
+temporal M1_age_sex_bmi_shared weighted_predicted_pct,4.316030752319744,4.31603,5.1e-06,True
+temporal M1_age_sex_bmi_shared weighted_AUROC,0.7928769326754075,0.79288,5.1e-06,True
+temporal M1_age_sex_bmi_shared weighted_average_precision,0.12647423037527344,0.12647,5.1e-06,True
+temporal M1_age_sex_bmi_shared weighted_Brier,0.03421996956974907,0.03422,5.1e-06,True
+temporal M1_age_sex_bmi_shared calibration_intercept,-0.17642424467120696,-0.17642,5.1e-06,True
+temporal M1_age_sex_bmi_shared calibration_slope,0.9859428600703276,0.98594,5.1e-06,True
+temporal M1_age_sex_bmi_shared observed_expected_ratio,0.8534190707070773,0.85342,5.1e-06,True
+temporal M1_age_sex_bmi_available weighted_observed_pct,3.6833829537878837,3.68338,5.1e-06,True
+temporal M1_age_sex_bmi_available weighted_predicted_pct,4.242330150165374,4.24233,5.1e-06,True
+temporal M1_age_sex_bmi_available weighted_AUROC,0.7923319056920333,0.79233,5.1e-06,True
+temporal M1_age_sex_bmi_available weighted_average_precision,0.12464999448465267,0.12465,5.1e-06,True
+temporal M1_age_sex_bmi_available weighted_Brier,0.03413414072942347,0.03413,5.1e-06,True
+temporal M1_age_sex_bmi_available calibration_intercept,-0.15605825524176214,-0.15606,5.1e-06,True
+temporal M1_age_sex_bmi_available calibration_slope,1.0261498105284614,1.02615,5.1e-06,True
+temporal M1_age_sex_bmi_available observed_expected_ratio,0.8682452386795729,0.86825,5.1e-06,True
+temporal M2_age_sex_waist_shared weighted_observed_pct,3.6833829537878837,3.68338,5.1e-06,True
+temporal M2_age_sex_waist_shared weighted_predicted_pct,4.265745236988794,4.26575,5.1e-06,True
+temporal M2_age_sex_waist_shared weighted_AUROC,0.7951936690268953,0.79519,5.1e-06,True
+temporal M2_age_sex_waist_shared weighted_average_precision,0.14140401942440653,0.1414,5.1e-06,True
+temporal M2_age_sex_waist_shared weighted_Brier,0.03379290711933103,0.03379,5.1e-06,True
+temporal M2_age_sex_waist_shared calibration_intercept,-0.16360130885461402,-0.1636,5.1e-06,True
+temporal M2_age_sex_waist_shared calibration_slope,0.9938900219283149,0.99389,5.1e-06,True
+temporal M2_age_sex_waist_shared observed_expected_ratio,0.8634793568656711,0.86348,5.1e-06,True
+temporal M2_age_sex_waist_available weighted_observed_pct,3.6833829537878837,3.68338,5.1e-06,True
+temporal M2_age_sex_waist_available weighted_predicted_pct,4.248795199020901,4.2488,5.1e-06,True
+temporal M2_age_sex_waist_available weighted_AUROC,0.7950900801690415,0.79509,5.1e-06,True
+temporal M2_age_sex_waist_available weighted_average_precision,0.14142834430841317,0.14143,5.1e-06,True
+temporal M2_age_sex_waist_available weighted_Brier,0.03378220340202948,0.03378,5.1e-06,True
+temporal M2_age_sex_waist_available calibration_intercept,-0.15901541017890095,-0.15902,5.1e-06,True
+temporal M2_age_sex_waist_available calibration_slope,0.9982603268550089,0.99826,5.1e-06,True
+temporal M2_age_sex_waist_available observed_expected_ratio,0.8669240999511315,0.86692,5.1e-06,True
+temporal M3_full_core_shared weighted_observed_pct,3.6833829537878837,3.68338,5.1e-06,True
+temporal M3_full_core_shared weighted_predicted_pct,4.28666089908321,4.28666,5.1e-06,True
+temporal M3_full_core_shared weighted_AUROC,0.7979033596619658,0.7979,5.1e-06,True
+temporal M3_full_core_shared weighted_average_precision,0.13546324432078458,0.13546,5.1e-06,True
+temporal M3_full_core_shared weighted_Brier,0.0339151456059874,0.03392,5.1e-06,True
+temporal M3_full_core_shared calibration_intercept,-0.16917581223382389,-0.16918,5.1e-06,True
+temporal M3_full_core_shared calibration_slope,0.993481592492051,0.99348,5.1e-06,True
+temporal M3_full_core_shared observed_expected_ratio,0.8592662308734639,0.85927,5.1e-06,True
+temporal M3_ridge_shared weighted_observed_pct,3.6833829537878837,3.68338,5.1e-06,True
+temporal M3_ridge_shared weighted_predicted_pct,4.28365554601027,4.28366,5.1e-06,True
+temporal M3_ridge_shared weighted_AUROC,0.7978211926242191,0.79782,5.1e-06,True
+temporal M3_ridge_shared weighted_average_precision,0.13572430868186075,0.13572,5.1e-06,True
+temporal M3_ridge_shared weighted_Brier,0.03390632616256678,0.03391,5.1e-06,True
+temporal M3_ridge_shared calibration_intercept,-0.16828338008613164,-0.16828,5.1e-06,True
+temporal M3_ridge_shared calibration_slope,0.9974805901207375,0.99748,5.1e-06,True
+temporal M3_ridge_shared observed_expected_ratio,0.85986908009411,0.85987,5.1e-06,True
+natural Complete_input_only predictions_n,2390.0,2390.0,5.1e-06,True
+natural Complete_input_only weighted_coverage_pct,96.37655595839033,96.37656,5.1e-06,True
+natural Complete_input_only AUROC,0.7979033596619658,0.7979,5.1e-06,True
+natural Complete_input_only Brier,0.0339151456059874,0.03392,5.1e-06,True
+natural Complete_input_only event_capture_pct,54.15986195255781,54.15986,5.1e-06,True
+natural Complete_input_only testing_yield_pct,10.166096356961546,10.1661,5.1e-06,True
+natural Complete_input_only events_without_score_pct,5.43909764926229,5.4391,5.1e-05,True
+natural Mean_imputation predictions_n,2477.0,2477.0,5.1e-06,True
+natural Mean_imputation weighted_coverage_pct,100.0,100.0,5.1e-06,True
+natural Mean_imputation AUROC,0.8025183533685315,0.80252,5.1e-06,True
+natural Mean_imputation Brier,0.03443108265531511,0.03443,5.1e-06,True
+natural Mean_imputation event_capture_pct,58.67673631011004,58.67674,5.1e-06,True
+natural Mean_imputation testing_yield_pct,11.01393788195266,11.01394,5.1e-06,True
+natural Mean_imputation events_without_score_pct,0.0,0.0,5.1e-05,True
+natural Shared_fallback predictions_n,2477.0,2477.0,5.1e-06,True
+natural Shared_fallback weighted_coverage_pct,100.0,100.0,5.1e-06,True
+natural Shared_fallback AUROC,0.8031890570863944,0.80319,5.1e-06,True
+natural Shared_fallback Brier,0.034297077112893364,0.0343,5.1e-06,True
+natural Shared_fallback event_capture_pct,57.947960097733805,57.94796,5.1e-06,True
+natural Shared_fallback testing_yield_pct,10.877142681031206,10.87714,5.1e-06,True
+natural Shared_fallback events_without_score_pct,0.0,0.0,5.1e-05,True
+natural Guarded_fallback predictions_n,2464.0,2464.0,5.1e-06,True
+natural Guarded_fallback weighted_coverage_pct,99.4928794954753,99.49288,5.1e-06,True
+natural Guarded_fallback AUROC,0.8035527480825528,0.80355,5.1e-06,True
+natural Guarded_fallback Brier,0.034451634836806216,0.03445,5.1e-06,True
+natural Guarded_fallback event_capture_pct,58.67673631011004,58.67674,5.1e-06,True
+natural Guarded_fallback testing_yield_pct,11.013937881952662,11.01394,5.1e-06,True
+natural Guarded_fallback events_without_score_pct,0.0,0.0,5.1e-05,True
+"joint ['Clean', '0.0', 'Complete_input_only'] weighted_coverage_pct",100.0,100.0,5.1e-06,True
+"joint ['Clean', '0.0', 'Complete_input_only'] mean_AUROC",0.7979033596619658,0.7979,5.1e-06,True
+"joint ['Clean', '0.0', 'Complete_input_only'] mean_Brier",0.0339151456059874,0.03392,5.1e-06,True
+"joint ['Clean', '0.0', 'Complete_input_only'] mean_event_capture_pct",56.64588741581699,56.64589,5.1e-06,True
+"joint ['Clean', '0.0', 'Complete_input_only'] mean_testing_yield_pct",10.432424805480407,10.43242,5.1e-06,True
+"joint ['Clean', '0.0', 'Complete_input_only'] mean_events_without_score_pct",0.0,0.0,5.1e-06,True
+"joint ['Clean', '0.0', 'Guarded_fallback'] weighted_coverage_pct",100.0,100.0,5.1e-06,True
+"joint ['Clean', '0.0', 'Guarded_fallback'] mean_AUROC",0.7979033596619658,0.7979,5.1e-06,True
+"joint ['Clean', '0.0', 'Guarded_fallback'] mean_Brier",0.0339151456059874,0.03392,5.1e-06,True
+"joint ['Clean', '0.0', 'Guarded_fallback'] mean_event_capture_pct",56.64588741581699,56.64589,5.1e-06,True
+"joint ['Clean', '0.0', 'Guarded_fallback'] mean_testing_yield_pct",10.432424805480407,10.43242,5.1e-06,True
+"joint ['Clean', '0.0', 'Guarded_fallback'] mean_events_without_score_pct",0.0,0.0,5.1e-06,True
+"joint ['Clean', '0.0', 'Mean_imputation'] weighted_coverage_pct",100.0,100.0,5.1e-06,True
+"joint ['Clean', '0.0', 'Mean_imputation'] mean_AUROC",0.7979033596619658,0.7979,5.1e-06,True
+"joint ['Clean', '0.0', 'Mean_imputation'] mean_Brier",0.0339151456059874,0.03392,5.1e-06,True
+"joint ['Clean', '0.0', 'Mean_imputation'] mean_event_capture_pct",56.64588741581699,56.64589,5.1e-06,True
+"joint ['Clean', '0.0', 'Mean_imputation'] mean_testing_yield_pct",10.432424805480407,10.43242,5.1e-06,True
+"joint ['Clean', '0.0', 'Mean_imputation'] mean_events_without_score_pct",0.0,0.0,5.1e-06,True
+"joint ['Clean', '0.0', 'Shared_fallback'] weighted_coverage_pct",100.0,100.0,5.1e-06,True
+"joint ['Clean', '0.0', 'Shared_fallback'] mean_AUROC",0.7979033596619658,0.7979,5.1e-06,True
+"joint ['Clean', '0.0', 'Shared_fallback'] mean_Brier",0.0339151456059874,0.03392,5.1e-06,True
+"joint ['Clean', '0.0', 'Shared_fallback'] mean_event_capture_pct",56.64588741581699,56.64589,5.1e-06,True
+"joint ['Clean', '0.0', 'Shared_fallback'] mean_testing_yield_pct",10.432424805480407,10.43242,5.1e-06,True
+"joint ['Clean', '0.0', 'Shared_fallback'] mean_events_without_score_pct",0.0,0.0,5.1e-06,True
+"joint ['Clean', '0.3', 'Complete_input_only'] weighted_coverage_pct",69.96355621991839,69.96356,5.1e-06,True
+"joint ['Clean', '0.3', 'Complete_input_only'] mean_AUROC",0.7972038112442603,0.7972,5.1e-06,True
+"joint ['Clean', '0.3', 'Complete_input_only'] mean_Brier",0.03406023863345082,0.03406,5.1e-06,True
+"joint ['Clean', '0.3', 'Complete_input_only'] mean_event_capture_pct",47.47585077077482,47.47585,5.1e-06,True
+"joint ['Clean', '0.3', 'Complete_input_only'] mean_testing_yield_pct",8.743586972282468,8.74359,5.1e-06,True
+"joint ['Clean', '0.3', 'Complete_input_only'] mean_events_without_score_pct",29.84427238549956,29.84427,5.1e-06,True
+"joint ['Clean', '0.3', 'Guarded_fallback'] weighted_coverage_pct",89.94733089557675,89.94733,5.1e-06,True
+"joint ['Clean', '0.3', 'Guarded_fallback'] mean_AUROC",0.7969951681511337,0.797,5.1e-06,True
+"joint ['Clean', '0.3', 'Guarded_fallback'] mean_Brier",0.03358434575316098,0.03358,5.1e-06,True
+"joint ['Clean', '0.3', 'Guarded_fallback'] mean_event_capture_pct",52.725645695763546,52.72565,5.1e-06,True
+"joint ['Clean', '0.3', 'Guarded_fallback'] mean_testing_yield_pct",9.710437229161752,9.71044,5.1e-06,True
+"joint ['Clean', '0.3', 'Guarded_fallback'] mean_events_without_score_pct",11.177509897514074,11.17751,5.1e-06,True
+"joint ['Clean', '0.3', 'Mean_imputation'] weighted_coverage_pct",100.0,100.0,5.1e-06,True
+"joint ['Clean', '0.3', 'Mean_imputation'] mean_AUROC",0.7819576050035358,0.78196,5.1e-06,True
+"joint ['Clean', '0.3', 'Mean_imputation'] mean_Brier",0.03411916735340641,0.03412,5.1e-06,True
+"joint ['Clean', '0.3', 'Mean_imputation'] mean_event_capture_pct",53.07459676584667,53.0746,5.1e-06,True
+"joint ['Clean', '0.3', 'Mean_imputation'] mean_testing_yield_pct",9.77470325032426,9.7747,5.1e-06,True
+"joint ['Clean', '0.3', 'Mean_imputation'] mean_events_without_score_pct",0.0,0.0,5.1e-06,True
+"joint ['Clean', '0.3', 'Shared_fallback'] weighted_coverage_pct",100.0,100.0,5.1e-06,True
+"joint ['Clean', '0.3', 'Shared_fallback'] mean_AUROC",0.7896089218156924,0.78961,5.1e-06,True
+"joint ['Clean', '0.3', 'Shared_fallback'] mean_Brier",0.034072869014196636,0.03407,5.1e-06,True
+"joint ['Clean', '0.3', 'Shared_fallback'] mean_event_capture_pct",55.06141900724615,55.06142,5.1e-06,True
+"joint ['Clean', '0.3', 'Shared_fallback'] mean_testing_yield_pct",10.140614609133143,10.14061,5.1e-06,True
+"joint ['Clean', '0.3', 'Shared_fallback'] mean_events_without_score_pct",0.0,0.0,5.1e-06,True
+"joint ['Clean', '0.5', 'Complete_input_only'] weighted_coverage_pct",50.122882106052025,50.12288,5.1e-06,True
+"joint ['Clean', '0.5', 'Complete_input_only'] mean_AUROC",0.8002326515091187,0.80023,5.1e-06,True
+"joint ['Clean', '0.5', 'Complete_input_only'] mean_Brier",0.03312885206193215,0.03313,5.1e-06,True
+"joint ['Clean', '0.5', 'Complete_input_only'] mean_event_capture_pct",41.431612990663105,41.43161,5.1e-06,True
+"joint ['Clean', '0.5', 'Complete_input_only'] mean_testing_yield_pct",7.6304248518872555,7.63042,5.1e-06,True
+"joint ['Clean', '0.5', 'Complete_input_only'] mean_events_without_score_pct",51.04047094590477,51.04047,5.1e-06,True
+"joint ['Clean', '0.5', 'Guarded_fallback'] weighted_coverage_pct",83.18859459490993,83.18859,5.1e-06,True
+"joint ['Clean', '0.5', 'Guarded_fallback'] mean_AUROC",0.7981124798987458,0.79811,5.1e-06,True
+"joint ['Clean', '0.5', 'Guarded_fallback'] mean_Brier",0.03306609692714214,0.03307,5.1e-06,True
+"joint ['Clean', '0.5', 'Guarded_fallback'] mean_event_capture_pct",50.027174198774404,50.02717,5.1e-06,True
+"joint ['Clean', '0.5', 'Guarded_fallback'] mean_testing_yield_pct",9.213462033497128,9.21346,5.1e-06,True
+"joint ['Clean', '0.5', 'Guarded_fallback'] mean_events_without_score_pct",19.11993562381425,19.11994,5.1e-06,True
+"joint ['Clean', '0.5', 'Mean_imputation'] weighted_coverage_pct",100.0,100.0,5.1e-06,True
+"joint ['Clean', '0.5', 'Mean_imputation'] mean_AUROC",0.7686393591283864,0.76864,5.1e-06,True
+"joint ['Clean', '0.5', 'Mean_imputation'] mean_Brier",0.03420575026532247,0.03421,5.1e-06,True
+"joint ['Clean', '0.5', 'Mean_imputation'] mean_event_capture_pct",50.04943161930736,50.04943,5.1e-06,True
+"joint ['Clean', '0.5', 'Mean_imputation'] mean_testing_yield_pct",9.21756116366645,9.21756,5.1e-06,True
+"joint ['Clean', '0.5', 'Mean_imputation'] mean_events_without_score_pct",0.0,0.0,5.1e-06,True
+"joint ['Clean', '0.5', 'Shared_fallback'] weighted_coverage_pct",100.0,100.0,5.1e-06,True
+"joint ['Clean', '0.5', 'Shared_fallback'] mean_AUROC",0.7807614646088579,0.78076,5.1e-06,True
+"joint ['Clean', '0.5', 'Shared_fallback'] mean_Brier",0.03415170424337593,0.03415,5.1e-06,True
+"joint ['Clean', '0.5', 'Shared_fallback'] mean_event_capture_pct",53.228234149945344,53.22823,5.1e-06,True
+"joint ['Clean', '0.5', 'Shared_fallback'] mean_testing_yield_pct",9.802998516406946,9.803,5.1e-06,True
+"joint ['Clean', '0.5', 'Shared_fallback'] mean_events_without_score_pct",0.0,0.0,5.1e-06,True
+"joint ['Higher_joint_random', '0.0', 'Complete_input_only'] weighted_coverage_pct",100.0,100.0,5.1e-06,True
+"joint ['Higher_joint_random', '0.0', 'Complete_input_only'] mean_AUROC",0.7948694492166554,0.79487,5.1e-06,True
+"joint ['Higher_joint_random', '0.0', 'Complete_input_only'] mean_Brier",0.03400615862826064,0.03401,5.1e-06,True
+"joint ['Higher_joint_random', '0.0', 'Complete_input_only'] mean_event_capture_pct",56.06747064429517,56.06747,5.1e-06,True
+"joint ['Higher_joint_random', '0.0', 'Complete_input_only'] mean_testing_yield_pct",10.32589828165997,10.3259,5.1e-06,True
+"joint ['Higher_joint_random', '0.0', 'Complete_input_only'] mean_events_without_score_pct",0.0,0.0,5.1e-06,True
+"joint ['Higher_joint_random', '0.0', 'Guarded_fallback'] weighted_coverage_pct",100.0,100.0,5.1e-06,True
+"joint ['Higher_joint_random', '0.0', 'Guarded_fallback'] mean_AUROC",0.7948694492166554,0.79487,5.1e-06,True
+"joint ['Higher_joint_random', '0.0', 'Guarded_fallback'] mean_Brier",0.03400615862826064,0.03401,5.1e-06,True
+"joint ['Higher_joint_random', '0.0', 'Guarded_fallback'] mean_event_capture_pct",56.06747064429517,56.06747,5.1e-06,True
+"joint ['Higher_joint_random', '0.0', 'Guarded_fallback'] mean_testing_yield_pct",10.32589828165997,10.3259,5.1e-06,True
+"joint ['Higher_joint_random', '0.0', 'Guarded_fallback'] mean_events_without_score_pct",0.0,0.0,5.1e-06,True
+"joint ['Higher_joint_random', '0.0', 'Mean_imputation'] weighted_coverage_pct",100.0,100.0,5.1e-06,True
+"joint ['Higher_joint_random', '0.0', 'Mean_imputation'] mean_AUROC",0.7948694492166554,0.79487,5.1e-06,True
+"joint ['Higher_joint_random', '0.0', 'Mean_imputation'] mean_Brier",0.03400615862826064,0.03401,5.1e-06,True
+"joint ['Higher_joint_random', '0.0', 'Mean_imputation'] mean_event_capture_pct",56.06747064429517,56.06747,5.1e-06,True
+"joint ['Higher_joint_random', '0.0', 'Mean_imputation'] mean_testing_yield_pct",10.32589828165997,10.3259,5.1e-06,True
+"joint ['Higher_joint_random', '0.0', 'Mean_imputation'] mean_events_without_score_pct",0.0,0.0,5.1e-06,True
+"joint ['Higher_joint_random', '0.0', 'Shared_fallback'] weighted_coverage_pct",100.0,100.0,5.1e-06,True
+"joint ['Higher_joint_random', '0.0', 'Shared_fallback'] mean_AUROC",0.7948694492166554,0.79487,5.1e-06,True
+"joint ['Higher_joint_random', '0.0', 'Shared_fallback'] mean_Brier",0.03400615862826064,0.03401,5.1e-06,True
+"joint ['Higher_joint_random', '0.0', 'Shared_fallback'] mean_event_capture_pct",56.06747064429517,56.06747,5.1e-06,True
+"joint ['Higher_joint_random', '0.0', 'Shared_fallback'] mean_testing_yield_pct",10.32589828165997,10.3259,5.1e-06,True
+"joint ['Higher_joint_random', '0.0', 'Shared_fallback'] mean_events_without_score_pct",0.0,0.0,5.1e-06,True
+"joint ['Higher_joint_random', '0.3', 'Complete_input_only'] weighted_coverage_pct",69.96355621991839,69.96356,5.1e-06,True
+"joint ['Higher_joint_random', '0.3', 'Complete_input_only'] mean_AUROC",0.7941404642845237,0.79414,5.1e-06,True
+"joint ['Higher_joint_random', '0.3', 'Complete_input_only'] mean_Brier",0.034159176432632686,0.03416,5.1e-06,True
+"joint ['Higher_joint_random', '0.3', 'Complete_input_only'] mean_event_capture_pct",47.54871524117014,47.54872,5.1e-06,True
+"joint ['Higher_joint_random', '0.3', 'Complete_input_only'] mean_testing_yield_pct",8.757006359692015,8.75701,5.1e-06,True
+"joint ['Higher_joint_random', '0.3', 'Complete_input_only'] mean_events_without_score_pct",29.84427238549956,29.84427,5.1e-06,True
+"joint ['Higher_joint_random', '0.3', 'Guarded_fallback'] weighted_coverage_pct",89.94733089557675,89.94733,5.1e-06,True
+"joint ['Higher_joint_random', '0.3', 'Guarded_fallback'] mean_AUROC",0.7946798199758359,0.79468,5.1e-06,True
+"joint ['Higher_joint_random', '0.3', 'Guarded_fallback'] mean_Brier",0.03370232318436432,0.0337,5.1e-06,True
+"joint ['Higher_joint_random', '0.3', 'Guarded_fallback'] mean_event_capture_pct",53.13933624349637,53.13934,5.1e-06,True
+"joint ['Higher_joint_random', '0.3', 'Guarded_fallback'] mean_testing_yield_pct",9.786626264744859,9.78663,5.1e-06,True
+"joint ['Higher_joint_random', '0.3', 'Guarded_fallback'] mean_events_without_score_pct",11.177509897514074,11.17751,5.1e-06,True
+"joint ['Higher_joint_random', '0.3', 'Mean_imputation'] weighted_coverage_pct",100.0,100.0,5.1e-06,True
+"joint ['Higher_joint_random', '0.3', 'Mean_imputation'] mean_AUROC",0.7803535178620831,0.78035,5.1e-06,True
+"joint ['Higher_joint_random', '0.3', 'Mean_imputation'] mean_Brier",0.03418085581011089,0.03418,5.1e-06,True
+"joint ['Higher_joint_random', '0.3', 'Mean_imputation'] mean_event_capture_pct",53.15110156943983,53.1511,5.1e-06,True
+"joint ['Higher_joint_random', '0.3', 'Mean_imputation'] mean_testing_yield_pct",9.788793074796155,9.78879,5.1e-06,True
+"joint ['Higher_joint_random', '0.3', 'Mean_imputation'] mean_events_without_score_pct",0.0,0.0,5.1e-06,True
+"joint ['Higher_joint_random', '0.3', 'Shared_fallback'] weighted_coverage_pct",100.0,100.0,5.1e-06,True
+"joint ['Higher_joint_random', '0.3', 'Shared_fallback'] mean_AUROC",0.7874735303367281,0.78747,5.1e-06,True
+"joint ['Higher_joint_random', '0.3', 'Shared_fallback'] mean_Brier",0.03417850274096129,0.03418,5.1e-06,True
+"joint ['Higher_joint_random', '0.3', 'Shared_fallback'] mean_event_capture_pct",54.67699049118066,54.67699,5.1e-06,True
+"joint ['Higher_joint_random', '0.3', 'Shared_fallback'] mean_testing_yield_pct",10.069814736981852,10.06981,5.1e-06,True
+"joint ['Higher_joint_random', '0.3', 'Shared_fallback'] mean_events_without_score_pct",0.0,0.0,5.1e-06,True
+"joint ['Higher_joint_random', '0.5', 'Complete_input_only'] weighted_coverage_pct",50.122882106052025,50.12288,5.1e-06,True
+"joint ['Higher_joint_random', '0.5', 'Complete_input_only'] mean_AUROC",0.7985920762566867,0.79859,5.1e-06,True
+"joint ['Higher_joint_random', '0.5', 'Complete_input_only'] mean_Brier",0.033218012128577654,0.03322,5.1e-06,True
+"joint ['Higher_joint_random', '0.5', 'Complete_input_only'] mean_event_capture_pct",40.51657305020766,40.51657,5.1e-06,True
+"joint ['Higher_joint_random', '0.5', 'Complete_input_only'] mean_testing_yield_pct",7.461902725951822,7.4619,5.1e-06,True
+"joint ['Higher_joint_random', '0.5', 'Complete_input_only'] mean_events_without_score_pct",51.04047094590477,51.04047,5.1e-06,True
+"joint ['Higher_joint_random', '0.5', 'Guarded_fallback'] weighted_coverage_pct",83.18859459490993,83.18859,5.1e-06,True
+"joint ['Higher_joint_random', '0.5', 'Guarded_fallback'] mean_AUROC",0.7964128012656234,0.79641,5.1e-06,True
+"joint ['Higher_joint_random', '0.5', 'Guarded_fallback'] mean_Brier",0.033214915622999636,0.03321,5.1e-06,True
+"joint ['Higher_joint_random', '0.5', 'Guarded_fallback'] mean_event_capture_pct",50.347805903581154,50.34781,5.1e-06,True
+"joint ['Higher_joint_random', '0.5', 'Guarded_fallback'] mean_testing_yield_pct",9.272512501293589,9.27251,5.1e-06,True
+"joint ['Higher_joint_random', '0.5', 'Guarded_fallback'] mean_events_without_score_pct",19.11993562381425,19.11994,5.1e-06,True
+"joint ['Higher_joint_random', '0.5', 'Mean_imputation'] weighted_coverage_pct",100.0,100.0,5.1e-06,True
+"joint ['Higher_joint_random', '0.5', 'Mean_imputation'] mean_AUROC",0.7682642280326781,0.76826,5.1e-06,True
+"joint ['Higher_joint_random', '0.5', 'Mean_imputation'] mean_Brier",0.03424821153039155,0.03425,5.1e-06,True
+"joint ['Higher_joint_random', '0.5', 'Mean_imputation'] mean_event_capture_pct",51.08258753634418,51.08259,5.1e-06,True
+"joint ['Higher_joint_random', '0.5', 'Mean_imputation'] mean_testing_yield_pct",9.407836608337378,9.40784,5.1e-06,True
+"joint ['Higher_joint_random', '0.5', 'Mean_imputation'] mean_events_without_score_pct",0.0,0.0,5.1e-06,True
+"joint ['Higher_joint_random', '0.5', 'Shared_fallback'] weighted_coverage_pct",100.0,100.0,5.1e-06,True
+"joint ['Higher_joint_random', '0.5', 'Shared_fallback'] mean_AUROC",0.7793507579409616,0.77935,5.1e-06,True
+"joint ['Higher_joint_random', '0.5', 'Shared_fallback'] mean_Brier",0.03427508093926286,0.03428,5.1e-06,True
+"joint ['Higher_joint_random', '0.5', 'Shared_fallback'] mean_event_capture_pct",52.69451003847676,52.69451,5.1e-06,True
+"joint ['Higher_joint_random', '0.5', 'Shared_fallback'] mean_testing_yield_pct",9.70470300169649,9.7047,5.1e-06,True
+"joint ['Higher_joint_random', '0.5', 'Shared_fallback'] mean_events_without_score_pct",0.0,0.0,5.1e-06,True
+"systematic ['M1', '-6.0'] weighted_AUROC",0.7928769326754075,0.79288,5.1e-06,True
+"systematic ['M1', '-6.0'] weighted_Brier",0.03421996956974907,0.03422,5.1e-06,True
+"systematic ['M1', '-6.0'] calibration_intercept",-0.17642424467120696,-0.17642,5.1e-06,True
+"systematic ['M1', '-6.0'] calibration_slope",0.9859428600703276,0.98594,5.1e-06,True
+"systematic ['M2', '-6.0'] weighted_AUROC",0.7951936690268953,0.79519,5.1e-06,True
+"systematic ['M2', '-6.0'] weighted_Brier",0.03368658897713198,0.03369,5.1e-06,True
+"systematic ['M2', '-6.0'] calibration_intercept",0.13480057824185793,0.1348,5.1e-06,True
+"systematic ['M2', '-6.0'] calibration_slope",0.9938900219283154,0.99389,5.1e-06,True
+"systematic ['M3', '-6.0'] weighted_AUROC",0.7979033596619658,0.7979,5.1e-06,True
+"systematic ['M3', '-6.0'] weighted_Brier",0.03378853873865878,0.03379,5.1e-06,True
+"systematic ['M3', '-6.0'] calibration_intercept",0.02234500239346478,0.02235,5.1e-06,True
+"systematic ['M3', '-6.0'] calibration_slope",0.9934815924920517,0.99348,5.1e-06,True
+"systematic ['M1', '0.0'] weighted_AUROC",0.7928769326754075,0.79288,5.1e-06,True
+"systematic ['M1', '0.0'] weighted_Brier",0.03421996956974907,0.03422,5.1e-06,True
+"systematic ['M1', '0.0'] calibration_intercept",-0.17642424467120696,-0.17642,5.1e-06,True
+"systematic ['M1', '0.0'] calibration_slope",0.9859428600703276,0.98594,5.1e-06,True
+"systematic ['M2', '0.0'] weighted_AUROC",0.7951936690268953,0.79519,5.1e-06,True
+"systematic ['M2', '0.0'] weighted_Brier",0.03379290711933103,0.03379,5.1e-06,True
+"systematic ['M2', '0.0'] calibration_intercept",-0.16360130885461402,-0.1636,5.1e-06,True
+"systematic ['M2', '0.0'] calibration_slope",0.9938900219283149,0.99389,5.1e-06,True
+"systematic ['M3', '0.0'] weighted_AUROC",0.7979033596619658,0.7979,5.1e-06,True
+"systematic ['M3', '0.0'] weighted_Brier",0.0339151456059874,0.03392,5.1e-06,True
+"systematic ['M3', '0.0'] calibration_intercept",-0.16917581223382389,-0.16918,5.1e-06,True
+"systematic ['M3', '0.0'] calibration_slope",0.993481592492051,0.99348,5.1e-06,True
+"systematic ['M1', '6.0'] weighted_AUROC",0.7928769326754075,0.79288,5.1e-06,True
+"systematic ['M1', '6.0'] weighted_Brier",0.03421996956974907,0.03422,5.1e-06,True
+"systematic ['M1', '6.0'] calibration_intercept",-0.17642424467120696,-0.17642,5.1e-06,True
+"systematic ['M1', '6.0'] calibration_slope",0.9859428600703276,0.98594,5.1e-06,True
+"systematic ['M2', '6.0'] weighted_AUROC",0.7951936690268953,0.79519,5.1e-06,True
+"systematic ['M2', '6.0'] weighted_Brier",0.034515549558386746,0.03452,5.1e-06,True
+"systematic ['M2', '6.0'] calibration_intercept",-0.46200319595108613,-0.462,5.1e-06,True
+"systematic ['M2', '6.0'] calibration_slope",0.9938900219283155,0.99389,5.1e-06,True
+"systematic ['M3', '6.0'] weighted_AUROC",0.7979033596619658,0.7979,5.1e-06,True
+"systematic ['M3', '6.0'] weighted_Brier",0.03429213792179584,0.03429,5.1e-06,True
+"systematic ['M3', '6.0'] calibration_intercept",-0.3606966268611125,-0.3607,5.1e-06,True
+"systematic ['M3', '6.0'] calibration_slope",0.9934815924920509,0.99348,5.1e-06,True
+bootstrap fallback_capture_pct estimate,52.694510038476764,52.69451,5.1e-06,True
+bootstrap fallback_capture_pct bootstrap_se,5.145680935805166,5.14568,5.1e-06,True
+bootstrap fallback_capture_pct lower_95,43.955201887919515,43.9552,5.1e-06,True
+bootstrap fallback_capture_pct upper_95,63.369090604392554,63.36909,5.1e-06,True
+bootstrap fallback_capture_pct valid_replicates,500.0,500.0,5.1e-06,True
+bootstrap imputation_capture_pct estimate,51.082587536344185,51.08259,5.1e-06,True
+bootstrap imputation_capture_pct bootstrap_se,4.873669662415698,4.87367,5.1e-06,True
+bootstrap imputation_capture_pct lower_95,42.66238838637018,42.66239,5.1e-06,True
+bootstrap imputation_capture_pct upper_95,61.09018861573757,61.09019,5.1e-06,True
+bootstrap imputation_capture_pct valid_replicates,500.0,500.0,5.1e-06,True
+bootstrap complete_capture_pct estimate,40.51657305020767,40.51657,5.1e-06,True
+bootstrap complete_capture_pct bootstrap_se,1.793795737697204,1.7938,5.1e-06,True
+bootstrap complete_capture_pct lower_95,37.132893455692034,37.13289,5.1e-06,True
+bootstrap complete_capture_pct upper_95,44.28169679653082,44.2817,5.1e-06,True
+bootstrap complete_capture_pct valid_replicates,500.0,500.0,5.1e-06,True
+bootstrap guarded_capture_pct estimate,50.34780590358115,50.34781,5.1e-06,True
+bootstrap guarded_capture_pct bootstrap_se,3.8465425542916054,3.84654,5.1e-06,True
+bootstrap guarded_capture_pct lower_95,43.1960061779018,43.19601,5.1e-06,True
+bootstrap guarded_capture_pct upper_95,57.92631447423437,57.92631,5.1e-06,True
+bootstrap guarded_capture_pct valid_replicates,500.0,500.0,5.1e-06,True
+bootstrap fallback_vs_imputation_pp estimate,1.611922502132579,1.61192,5.1e-06,True
+bootstrap fallback_vs_imputation_pp bootstrap_se,1.4616749327444836,1.46167,5.1e-06,True
+bootstrap fallback_vs_imputation_pp lower_95,-0.542430277522989,-0.54243,5.1e-06,True
+bootstrap fallback_vs_imputation_pp upper_95,4.601753874332366,4.60175,5.1e-06,True
+bootstrap fallback_vs_imputation_pp valid_replicates,500.0,500.0,5.1e-06,True
+bootstrap fallback_vs_complete_pp estimate,12.177936988269096,12.17794,5.1e-06,True
+bootstrap fallback_vs_complete_pp bootstrap_se,4.024364321880446,4.02436,5.1e-06,True
+bootstrap fallback_vs_complete_pp lower_95,4.893034055428579,4.89303,5.1e-06,True
+bootstrap fallback_vs_complete_pp upper_95,20.689839574801294,20.68984,5.1e-06,True
+bootstrap fallback_vs_complete_pp valid_replicates,500.0,500.0,5.1e-06,True
+bootstrap guarded_vs_unrestricted_pp estimate,-2.3467041348956172,-2.3467,5.1e-06,True
+bootstrap guarded_vs_unrestricted_pp bootstrap_se,1.6511845584628464,1.65118,5.1e-06,True
+bootstrap guarded_vs_unrestricted_pp lower_95,-5.56793633878041,-5.56794,5.1e-06,True
+bootstrap guarded_vs_unrestricted_pp upper_95,0.2970874363097018,0.29709,5.1e-06,True
+bootstrap guarded_vs_unrestricted_pp valid_replicates,500.0,500.0,5.1e-06,True
+bootstrap M3_weighted_AUROC estimate,0.7979033596619658,0.7979,5.1e-06,True
+bootstrap M3_weighted_AUROC bootstrap_se,0.020830191031456054,0.02083,5.1e-06,True
+bootstrap M3_weighted_AUROC lower_95,0.7593402722454502,0.75934,5.1e-06,True
+bootstrap M3_weighted_AUROC upper_95,0.841741231381102,0.84174,5.1e-06,True
+bootstrap M3_weighted_AUROC valid_replicates,500.0,500.0,5.1e-06,True
+bootstrap M3_weighted_Brier estimate,0.0339151456059874,0.03392,5.1e-06,True
+bootstrap M3_weighted_Brier bootstrap_se,0.003501685638667615,0.0035,5.1e-06,True
+bootstrap M3_weighted_Brier lower_95,0.027088313803705102,0.02709,5.1e-06,True
+bootstrap M3_weighted_Brier upper_95,0.04055146053201983,0.04055,5.1e-06,True
+bootstrap M3_weighted_Brier valid_replicates,500.0,500.0,5.1e-06,True
+bootstrap M3_calibration_intercept estimate,-0.16917581223382389,-0.16918,5.1e-06,True
+bootstrap M3_calibration_intercept bootstrap_se,0.13382818713356248,0.13383,5.1e-06,True
+bootstrap M3_calibration_intercept lower_95,-0.4703676378185167,-0.47037,5.1e-06,True
+bootstrap M3_calibration_intercept upper_95,0.05853444029953847,0.05853,5.1e-06,True
+bootstrap M3_calibration_intercept valid_replicates,500.0,500.0,5.1e-06,True
+bootstrap M3_calibration_slope estimate,0.993481592492051,0.99348,5.1e-06,True
+bootstrap M3_calibration_slope bootstrap_se,0.08092850469955395,0.08093,5.1e-06,True
+bootstrap M3_calibration_slope lower_95,0.8507975543133509,0.8508,5.1e-06,True
+bootstrap M3_calibration_slope upper_95,1.1657318399373284,1.16573,5.1e-06,True
+bootstrap M3_calibration_slope valid_replicates,500.0,500.0,5.1e-06,True
+bootstrap M3_observed_expected_ratio estimate,0.8592662308734639,0.85927,5.1e-06,True
+bootstrap M3_observed_expected_ratio bootstrap_se,0.10187229296506627,0.10187,5.1e-06,True
+bootstrap M3_observed_expected_ratio lower_95,0.6540439546186263,0.65404,5.1e-06,True
+bootstrap M3_observed_expected_ratio upper_95,1.0538006034098422,1.0538,5.1e-06,True
+bootstrap M3_observed_expected_ratio valid_replicates,500.0,500.0,5.1e-06,True
+2017-2020 Random_selection AUROC,0.5,0.5,5.1e-06,True
+2017-2020 Random_selection capture,20.000000000000004,20.0,5.1e-06,True
+2017-2020 Age AUROC,0.6859216329577092,0.68592,5.1e-06,True
+2017-2020 Age capture,40.181386971637565,40.18139,5.1e-06,True
+2017-2020 BMI AUROC,0.7216018749718313,0.7216,5.1e-06,True
+2017-2020 BMI capture,49.26016216488516,49.26016,5.1e-06,True
+2017-2020 Waist_circumference AUROC,0.752708730776037,0.75271,5.1e-06,True
+2017-2020 Waist_circumference capture,46.41447803179444,46.41448,5.1e-06,True
+2017-2020 Waist_to_height_ratio AUROC,0.7549102041922024,0.75491,5.1e-06,True
+2017-2020 Waist_to_height_ratio capture,48.82683548629833,48.82684,5.1e-06,True
+2017-2020 M0 AUROC,0.6717921266512072,0.67179,5.1e-06,True
+2017-2020 M0 capture,35.642898998473775,35.6429,5.1e-06,True
+2017-2020 M1 AUROC,0.7722724295347944,0.77227,5.1e-06,True
+2017-2020 M1 capture,52.966223359413604,52.96622,5.1e-06,True
+2017-2020 M2 AUROC,0.773881399248036,0.77388,5.1e-06,True
+2017-2020 M2 capture,54.51149780740176,54.5115,5.1e-06,True
+2017-2020 M3 AUROC,0.7742768104221197,0.77428,5.1e-06,True
+2017-2020 M3 capture,53.59838253161898,53.59838,5.1e-06,True
+2021-2023 Random_selection AUROC,0.5,0.5,5.1e-06,True
+2021-2023 Random_selection capture,20.000000000000004,20.0,5.1e-06,True
+2021-2023 Age AUROC,0.6796803666295503,0.67968,5.1e-06,True
+2021-2023 Age capture,38.585268685314645,38.58527,5.1e-06,True
+2021-2023 BMI AUROC,0.7179745975838345,0.71797,5.1e-06,True
+2021-2023 BMI capture,48.79776615043089,48.79777,5.1e-06,True
+2021-2023 Waist_circumference AUROC,0.7540068732754849,0.75401,5.1e-06,True
+2021-2023 Waist_circumference capture,51.99718695402163,51.99719,5.1e-06,True
+2021-2023 Waist_to_height_ratio AUROC,0.7683387711441332,0.76834,5.1e-06,True
+2021-2023 Waist_to_height_ratio capture,50.860104210573674,50.8601,5.1e-06,True
+2021-2023 M0 AUROC,0.6856085420654625,0.68561,5.1e-06,True
+2021-2023 M0 capture,36.59338640577053,36.59339,5.1e-06,True
+2021-2023 M1 AUROC,0.7928769326754075,0.79288,5.1e-06,True
+2021-2023 M1 capture,54.04226372442606,54.04226,5.1e-06,True
+2021-2023 M2 AUROC,0.7951936690268953,0.79519,5.1e-06,True
+2021-2023 M2 capture,57.992776950006366,57.99278,5.1e-06,True
+2021-2023 M3 AUROC,0.7979033596619658,0.7979,5.1e-06,True
+2021-2023 M3 capture,56.64588741581699,56.64589,5.1e-06,True

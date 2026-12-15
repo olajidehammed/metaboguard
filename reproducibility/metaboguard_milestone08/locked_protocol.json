@@ -1,0 +1,39 @@
+{
+  "status": "Reconstructed from historical locked evaluation; original file missing",
+  "historical_protocol_sha256": "950154955b10452da786cd305fc20467ff2ebb1f9e58511a89f95718a4969ab0",
+  "development_fingerprint": "25260f18d2acb117f28eee7a3c9744d6a9afd0dd274497f252a22f2cb10a801e",
+  "validation_fingerprint": "e320b8fd0803602b8fc47dfb3c534aa757e5a42c8dae7fab80e9eae2aa29d37b",
+  "frozen_model_sha256": "253fd561c8a46de3c4424e98688b02863a9f1512ff6ec3e59e49902283fbb19b",
+  "primary_candidate": "Shared_fallback",
+  "primary_comparator": "Mean_imputation",
+  "primary_stress_scenario": {
+    "missingness": 0.5,
+    "measurement_error": "Higher_joint_random",
+    "testing_capacity": 0.2
+  },
+  "simulation_seed": 20261217,
+  "bootstrap_seed": 20261218,
+  "simulation_repeats": 20,
+  "bootstrap_replicates": 500,
+  "capacities": [
+    0.1,
+    0.2,
+    0.3
+  ],
+  "missing_rates": [
+    0.0,
+    0.3,
+    0.5
+  ],
+  "measurement_error_sd": [
+    5.0,
+    3.0,
+    6.0
+  ],
+  "means": {
+    "BMXBMI": 29.147401745522284,
+    "BMXWAIST": 98.86565381702471
+  },
+  "recalibration": false,
+  "clinical_use": false
+}

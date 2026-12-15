@@ -1,0 +1,7 @@
+Recovered Python-model equivalence: PASS (8 comparisons, recorded by recovery pipeline).
+Node.js rerun: PASS (30 synthetic routes; 120 cross-language policy estimates; invalid inputs, BMI, negative controls, offline dependency checks).
+Recovery comparison ledger: 440/440 recorded differences independently checked against recorded tolerances.
+Chromium 144 headless offline DOM test: PASS (21 named checks; 30 routes and 120 displayed estimates).
+Direct file:// navigation: NOT TESTED (blocked by administrator policy in test environment). HTML was injected in an offline browser context instead. Local file opening on user device remains pending.
+No HTTP(S) requests or uncaught JS errors in completed DOM test.
+No independent raw-data reanalysis performed in this audit. Models and protocols reconstructed, not byte-identical originals.

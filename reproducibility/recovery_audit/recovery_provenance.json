@@ -1,0 +1,15 @@
+{
+  "original_model_bytes_recovered": false,
+  "original_protocol_bytes_recovered": false,
+  "historical_protocol_sha256": "950154955b10452da786cd305fc20467ff2ebb1f9e58511a89f95718a4969ab0",
+  "reconstructed_model_sha256": "253fd561c8a46de3c4424e98688b02863a9f1512ff6ec3e59e49902283fbb19b",
+  "reconstructed_protocol_sha256": "be77afb8431448c8b49df827812278d19212801aed3d592d3c2d996482fea02f",
+  "numeric_comparisons": 440,
+  "both_cohort_hashes_match": true,
+  "original_source_hashes_available": [
+    "P_GLU",
+    "GLU_L"
+  ],
+  "status": "Reproduced selected recorded results to displayed precision; not byte-identical original pipeline. Milestones 05\u201307 historical logs retained, not rerun.",
+  "clinical_use": false
+}

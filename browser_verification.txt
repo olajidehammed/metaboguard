@@ -1,0 +1,23 @@
+Browser version: 144.0.7559.96
+PASS | HTML loads in offline browser via injected content
+PASS | Default route M3
+PASS | 30 DOM routing cases / 120 displayed policy estimates
+PASS | Invalid anthropometry rejected
+PASS | Missing age rejected
+PASS | Reset restores valid example
+PASS | Extrapolation warning displayed
+PASS | Measurement lab opens
+PASS | Zero-error scenario leaves all displayed estimates unchanged
+PASS | Waist perturbation negative controls
+PASS | Impossible height rejected
+PASS | All six evidence tables rendered
+PASS | Inconclusive primary result disclosed
+PASS | Keyboard tab navigation
+PASS | Geographic and clinical limits disclosed
+PASS | Fresh page clears entered values
+PASS | No storage API calls in application source
+PASS | Mobile page fits viewport
+PASS | Mobile evidence tables scroll within page
+PASS | No HTTP(S) network requests
+PASS | No uncaught JavaScript errors
+BROWSER VERDICT: 21/21 named checks passed; includes 30 DOM routing cases and 120 displayed estimates.

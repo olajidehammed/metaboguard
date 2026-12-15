@@ -1,0 +1,13 @@
+# Prevent accidental inclusion of raw data and local recovery outputs
+**/private_nhanes_cache/
+**/restricted_data/
+**/uganda_data/
+*.xpt
+*.XPT
+*.sav
+*.dta
+*.parquet
+*.zip
+__pycache__/
+.venv/
+.env

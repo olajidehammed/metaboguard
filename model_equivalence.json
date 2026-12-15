@@ -1,0 +1,50 @@
+[
+  {
+    "cycle": "2017-2020",
+    "model": "M0",
+    "n": 3080,
+    "max_abs_difference": 2.0816681711721685e-16
+  },
+  {
+    "cycle": "2017-2020",
+    "model": "M1",
+    "n": 3038,
+    "max_abs_difference": 8.326672684688674e-16
+  },
+  {
+    "cycle": "2017-2020",
+    "model": "M2",
+    "n": 2971,
+    "max_abs_difference": 3.885780586188048e-16
+  },
+  {
+    "cycle": "2017-2020",
+    "model": "M3",
+    "n": 2962,
+    "max_abs_difference": 5.551115123125783e-16
+  },
+  {
+    "cycle": "2021-2023",
+    "model": "M0",
+    "n": 2477,
+    "max_abs_difference": 2.0816681711721685e-16
+  },
+  {
+    "cycle": "2021-2023",
+    "model": "M1",
+    "n": 2459,
+    "max_abs_difference": 1.1102230246251565e-15
+  },
+  {
+    "cycle": "2021-2023",
+    "model": "M2",
+    "n": 2395,
+    "max_abs_difference": 4.996003610813204e-16
+  },
+  {
+    "cycle": "2021-2023",
+    "model": "M3",
+    "n": 2390,
+    "max_abs_difference": 4.440892098500626e-16
+  }
+]
